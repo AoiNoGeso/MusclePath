@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		8358BDA32F6A6E55000051F9 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 8358BDA22F6A6E55000051F9 /* FirebaseFirestore */; };
 		BD1DFA812F66C4FE004DA116 /* AuthViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD1DFA772F66C4FE004DA116 /* AuthViewModel.swift */; };
 		BD1DFA832F66C4FE004DA116 /* Item.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD1DFA792F66C4FE004DA116 /* Item.swift */; };
 		BD1DFA842F66C4FE004DA116 /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD1DFA7A2F66C4FE004DA116 /* LoginView.swift */; };
@@ -16,9 +17,9 @@
 		BD1DFA892F66C4FE004DA116 /* WorkoutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD1DFA7F2F66C4FE004DA116 /* WorkoutView.swift */; };
 		BD1DFA972F6771C5004DA116 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD1DFA942F6771C5004DA116 /* ContentView.swift */; };
 		BD1DFA982F6771C5004DA116 /* MusclePathApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD1DFA952F6771C5004DA116 /* MusclePathApp.swift */; };
+		BD1DFA9E2F677300004DA116 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = BD1DFA9F2F677300004DA116 /* GoogleService-Info.plist */; };
 		BD52C4282F66BEAE00B66986 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = BD52C4272F66BEAE00B66986 /* FirebaseAuth */; };
 		BD52C42A2F66BEAE00B66986 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = BD52C4292F66BEAE00B66986 /* FirebaseCore */; };
-		BD1DFA9E2F677300004DA116 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = BD1DFA9F2F677300004DA116 /* GoogleService-Info.plist */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -31,8 +32,8 @@
 		BD1DFA7F2F66C4FE004DA116 /* WorkoutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutView.swift; sourceTree = "<group>"; };
 		BD1DFA942F6771C5004DA116 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		BD1DFA952F6771C5004DA116 /* MusclePathApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MusclePathApp.swift; sourceTree = "<group>"; };
-		BDB9DF152F651EBA00EB9CD3 /* MusclePath.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MusclePath.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		BD1DFA9F2F677300004DA116 /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		BDB9DF152F651EBA00EB9CD3 /* MusclePath.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MusclePath.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -50,12 +51,20 @@
 			files = (
 				BD52C42A2F66BEAE00B66986 /* FirebaseCore in Frameworks */,
 				BD52C4282F66BEAE00B66986 /* FirebaseAuth in Frameworks */,
+				8358BDA32F6A6E55000051F9 /* FirebaseFirestore in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		8358BDA12F6A6E55000051F9 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 		BD1DFA992F6771E5004DA116 /* App */ = {
 			isa = PBXGroup;
 			children = (
@@ -110,6 +119,7 @@
 				BD1DFA9A2F6771FA004DA116 /* Auth */,
 				BD1DFA992F6771E5004DA116 /* App */,
 				BDB9DF172F651EBA00EB9CD3 /* MusclePath */,
+				8358BDA12F6A6E55000051F9 /* Frameworks */,
 				BDB9DF162F651EBA00EB9CD3 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -144,6 +154,7 @@
 			packageProductDependencies = (
 				BD52C4272F66BEAE00B66986 /* FirebaseAuth */,
 				BD52C4292F66BEAE00B66986 /* FirebaseCore */,
+				8358BDA22F6A6E55000051F9 /* FirebaseFirestore */,
 			);
 			productName = MusclePath;
 			productReference = BDB9DF152F651EBA00EB9CD3 /* MusclePath.app */;
@@ -439,6 +450,11 @@
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
+		8358BDA22F6A6E55000051F9 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BD52C4262F66BEAE00B66986 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
 		BD52C4272F66BEAE00B66986 /* FirebaseAuth */ = {
 			isa = XCSwiftPackageProductDependency;
 			package = BD52C4262F66BEAE00B66986 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
