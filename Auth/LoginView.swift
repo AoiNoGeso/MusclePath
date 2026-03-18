@@ -104,7 +104,8 @@ struct LoginView: View {
 // ログイン後の遷移先（ここに友達のMapViewを組み込む）
 struct HomeView: View {
     @ObservedObject var viewModel: AuthViewModel
-    
+    @State private var survey = Survey()
+    @State private var didCompleteSurvey = false
     var body: some View {
         VStack(spacing: 0) {
             // 画面上部に小さくログアウトボタンを配置しておく
@@ -135,8 +136,15 @@ struct HomeView: View {
             .background(Color(.systemBackground))
             .zIndex(1) // マップの上にボタンが来るようにする
             
+            if didCompleteSurvey {
+                MapView()
+            } else {
+                SurveyView(survey: $survey) {
+                    didCompleteSurvey = true
+                }
+            }
             // ここで友達の作ったマップ画面を呼び出す！
-            MapView()
+            //MapView()
         }
         //追加 firebaseからデータ取得
         .onAppear {
